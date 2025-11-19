@@ -1,0 +1,1 @@
+// Placeholder para fetch de datos remotos simulados

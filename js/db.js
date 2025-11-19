@@ -1,0 +1,1 @@
+// Placeholder para IndexedDB si quieres guardar progreso futuro

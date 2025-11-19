@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Práctica - Múltiplos y Divisores</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+  <header>
+    <h1>Práctica</h1>
+    <button onclick="location.href='index.html'">Inicio</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Encuentra los múltiplos de un número</h2>
+      <label for="numero">Número:</label>
+      <input type="number" id="numero" value="3">
+      <button onclick="generarMultiplos()">Generar múltiplos</button>
+      <p id="resultado"></p>
+    </section>
+  </main>
+
+  <script>
+    function generarMultiplos() {
+      const n = parseInt(document.getElementById('numero').value);
+      let lista = [];
+      for (let i = 1; i <= 10; i++) {
+        lista.push(n * i);
+      }
+      document.getElementById('resultado').textContent = "Múltiplos: " + lista.join(", ");
+      // Vibrar si el usuario genera múltiplos
+      if (navigator.vibrate) navigator.vibrate(100);
+    }
+  </script>
+</body>
+</html>
